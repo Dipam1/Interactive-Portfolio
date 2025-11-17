@@ -1,0 +1,150 @@
+
+import type { PortfolioData } from './types';
+
+export const portfolioData: PortfolioData = {
+  name: 'Dipam Poudel',
+  title: 'Full Stack Developer',
+  location: 'Queens, NY, 11377',
+  contact: {
+    phone: '9296220922',
+    email: 'dipampoudel1998@gmail.com',
+    linkedin: 'linkedin.com/in/dipam-poudel',
+    linkedinUrl: 'https://linkedin.com/in/dipam-poudel',
+  },
+  summary:
+    'Full Stack Developer with 5+ years of hands-on experience in developing scalable enterprise applications and healthcare solutions using Java (Spring Boot), ReactJS, Node.js, Redux, and SQL/NoSQL databases. Skilled in designing responsive UIs, integrating REST/GraphQL APIs, optimizing backend performance, and deploying cloud-native applications. Experienced in Agile/Scrum methodologies, CI/CD pipelines, and delivering secure, HIPAA-compliant solutions. Strong focus on performance, accessibility, and collaboration across cross-functional teams.',
+  skills: [
+    {
+      category: 'Programming & Frameworks',
+      skills: ['Java', 'Spring Boot', 'Node.js', 'Express.js', 'ReactJS', 'Redux', 'TypeScript', 'JavaScript (ES6+)', 'HTML5', 'CSS3'],
+    },
+    { category: 'Databases', skills: ['SQL Server', 'MongoDB'] },
+    {
+      category: 'APIs & Tools',
+      skills: ['REST APIs', 'GraphQL', 'Zoho API', 'Material UI', 'Ant Design', 'Bootstrap'],
+    },
+    {
+      category: 'DevOps & Cloud',
+      skills: ['Git', 'Jenkins', 'Docker', 'AWS (EC2, S3, Lambda, CloudWatch)'],
+    },
+    {
+      category: 'Testing Tools',
+      skills: ['JUnit', 'Mockito', 'Jest', 'Mocha', 'Chai', 'Postman'],
+    },
+    { category: 'Methodologies', skills: ['Agile/Scrum', 'CI/CD pipelines'] },
+    {
+      category: 'Domain Expertise',
+      skills: ['Healthcare Applications', 'Clinical Research', 'Payment Systems', 'Analytics Dashboards'],
+    },
+  ],
+  experience: [
+    {
+      role: 'Full Stack Developer',
+      company: 'United Healthcare',
+      location: 'New York, NY',
+      period: 'Sept 2024 - Present',
+      responsibilities: [
+        'Designed and developed responsive web applications with ReactJS, Redux, TypeScript, and Spring Boot backend APIs.',
+        'Created reusable React components and hooks to accelerate development and ensure consistency across modules.',
+        'Built secure RESTful APIs in Java, integrating patient, claims, and coverage data with backend systems.',
+        'Implemented role-based authentication and authorization using Spring Security and JWT.',
+        'Collaborated with UI/UX teams to ensure compliance with WCAG 2.1 accessibility standards and HIPAA regulations.',
+        'Optimized backend SQL queries and microservices, improving transaction speed and scalability.',
+        'Used Redux middleware (Thunk/Saga) for state management in large-scale healthcare modules.',
+        'Integrated real-time data visualizations (charts, graphs) to aid decision-making for healthcare providers.',
+        'Improved application performance by reducing page load time by 30% using React performance optimizations.',
+        'Participated in Agile ceremonies (sprint planning, grooming, retrospectives) and contributed to backlog refinement.',
+        'Used Git, Jenkins, and CI/CD pipelines to ensure smooth deployment and code versioning.',
+      ],
+      technologies: ['Java', 'Spring Boot', 'ReactJS', 'Redux', 'TypeScript', 'REST APIs', 'SQL', 'Git', 'Agile/Scrum'],
+    },
+    {
+      role: 'Full Stack Developer',
+      company: 'Nimble Clinical Research',
+      location: 'New Jersey (Remote)',
+      period: 'Mar 2022 - Aug 2023',
+      responsibilities: [
+        'Developed front-end features using ReactJS, Redux, and TypeScript, ensuring a responsive and modern UI.',
+        'Built backend services with Java Spring Boot, managing clinical research workflows and task automation.',
+        'Integrated Zoho APIs for CRM and workflow automation, reducing manual effort by 25%.',
+        'Customized and enhanced Shopify themes using Liquid, HTML5, and CSS3 to meet branding requirements.',
+        'Created interactive dashboards with Material UI and Bootstrap for better research data visualization.',
+        'Designed GraphQL APIs for optimized querying of clinical data.',
+        'Implemented RESTful services for backend data integration with third-party applications.',
+        'Enhanced security with Spring Security, validating sensitive research data access.',
+        'Wrote unit and integration tests using JUnit, Mockito, and Jest to ensure high code coverage.',
+        'Collaborated with remote teams using Agile methodologies and tools like Jira and Confluence.',
+        'Deployed services on AWS cloud, ensuring high availability and scalability.',
+      ],
+      technologies: ['Java', 'Spring Boot', 'ReactJS', 'Redux', 'TypeScript', 'Zoho API', 'GraphQL', 'REST APIs', 'Shopify (Liquid)', 'Material UI', 'Bootstrap'],
+    },
+    {
+      role: 'Full Stack Developer',
+      company: 'Pegotec Pte. Ltd.',
+      location: 'Singapore City (Remote)',
+      period: 'Oct 2021 - Feb 2022',
+      responsibilities: [
+        'Built and deployed 5+ web applications using ReactJS (frontend) and Node.js/MongoDB (backend).',
+        'Migrated legacy applications to ReactJS class components, ensuring long-term maintainability.',
+        'Designed and implemented real-time dashboards with live maps and data streams for client monitoring.',
+        'Optimized MongoDB queries and indexes to enhance system performance and scalability.',
+        'Created RESTful APIs in Node.js for seamless integration with third-party services.',
+        'Deployed applications on AWS EC2 and S3 with Docker containers for CI/CD.',
+        'Implemented user authentication and authorization using JWT and OAuth 2.0.',
+        'Worked on SQL Server integration to handle hybrid relational and NoSQL workloads.',
+        'Used Ant Design and React libraries to deliver clean, reusable UI components.',
+        'Performed unit, integration, and API testing using Mocha, Chai, and Postman.',
+        'Maintained Git repositories with branching and pull request workflows, resolving conflicts proactively.',
+      ],
+      technologies: ['Node.js', 'ReactJS', 'Redux', 'MongoDB', 'SQL Server', 'AWS', 'Docker', 'Ant Design', 'REST APIs'],
+    },
+    {
+      role: 'Full Stack Developer',
+      company: 'Cedar Gate Technologies',
+      location: 'Connecticut, USA',
+      period: 'Jan 2019 - Sept 2021',
+      responsibilities: [
+        'Designed healthcare analytics dashboards using ReactJS for UI and Node.js for backend services.',
+        'Built data visualization modules to track value-based care metrics and population health insights.',
+        'Developed Node.js REST APIs for data ingestion from enterprise healthcare systems.',
+        'Optimized SQL queries and backend pipelines, improving large-scale dataset processing by 30%.',
+        'Integrated APIs with payment adjudication systems for bundled payments and claims processing.',
+        'Migrated monolithic applications into modular microservices with Node.js and Express.',
+        'Implemented secure data handling practices ensuring HIPAA compliance.',
+        'Created unit and integration tests with Mocha, Chai, and Jest for frontend and backend reliability.',
+        'Deployed and maintained services using Docker and Jenkins CI/CD pipelines.',
+        'Worked in Agile teams to deliver high-priority analytics modules across multiple sprints.',
+        'Coordinated with data engineers and business analysts to align technical solutions with client needs.',
+      ],
+      technologies: ['Node.js', 'ReactJS', 'SQL', 'Git', 'Docker', 'Healthcare Data Analytics', 'Payment Adjudication APIs'],
+    },
+  ],
+  education: [
+    {
+      degree: "Master's in Computer Science",
+      university: 'Monroe University',
+      location: 'New Rochelle, New York',
+    },
+    {
+      degree: "Bachelor's in Computer Science and Information Technology",
+      university: 'Tribhuvan University',
+      location: 'Baneshwor, Kathmandu',
+    },
+  ],
+  certifications: [
+    {
+      name: 'AWS Cloud Practitioner',
+      date: 'August 2025',
+    },
+    {
+      name: 'Object-Oriented Programming with Java – Part 1',
+      issuer: 'University of Helsinki',
+      date: 'September 12, 2019',
+    },
+    {
+      name: 'Object-Oriented Programming with Java – Part 2',
+      issuer: 'University of Helsinki',
+      date: 'October 17, 2019',
+    },
+  ],
+};

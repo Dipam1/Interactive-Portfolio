@@ -1,0 +1,5 @@
+{
+  "name": "Interactive Portfolio Resume",
+  "description": "A dynamic and interactive portfolio application that showcases a developer's resume. It features draggable, resizable, and animated windows for each section of the resume, creating a modern and engaging user experience.",
+  "requestFramePermissions": []
+}
